@@ -182,7 +182,7 @@ window.DEALHAWK_DEALS = [
     name: 'Sonos Arc Ultra Soundbar Bundle',
     store: 'Costco', sale: 849.99, usual: 1099.99, category: 'Audio', icon: 'soundbar',
     verdict: 'Good price',
-    evidence: '23% off; Sonos discounts are rare and usually smaller.',
+    evidence: '23% off a flagship soundbar bundle; Sonos rarely discounts at all, and almost never this deep.',
     source: 'Costco.com via BeeBulletin',
     link: 'https://www.costco.com/CatalogSearch?dept=All&keyword=Sonos+Arc+Ultra',
   },
