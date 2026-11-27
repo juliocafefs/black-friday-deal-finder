@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHawk — Real Black Friday Deals, Checked</title>
+<meta name="description" content="DealHawk hunts down real Black Friday deals: 22 checked deals at 6 stores, each with its sale price, usual price, store link and an honest verdict on whether the deal is really a deal.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand">
+      <span class="logo-mark" id="logo-mark" aria-hidden="true"></span>
+      <div class="brand-text">
+        <h1 class="brand-name">Deal<span class="brand-accent">Hawk</span></h1>
+        <p class="brand-tagline">Real Black Friday deals, checked by hand — and a straight answer on whether each one is really a deal.</p>
+      </div>
+    </div>
+    <div class="stats-bar" role="list" aria-label="Deal coverage">
+      <div class="stat" role="listitem"><span class="stat-number">22</span><span class="stat-label">deals tracked</span></div>
+      <div class="stat" role="listitem"><span class="stat-number">6</span><span class="stat-label">stores covered</span></div>
+      <div class="stat" role="listitem"><span class="stat-number">67%</span><span class="stat-label">deepest cut found</span></div>
+      <div class="stat" role="listitem"><span class="stat-number">Fri, Nov 27, 2026</span><span class="stat-label">prices last checked</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="search-row">
+      <label class="search-label" for="search-input">Hunt a deal</label>
+      <input id="search-input" class="search-input" type="search" placeholder="Try &quot;headphones&quot;, &quot;TV&quot; or &quot;Apple&quot;&hellip;" autocomplete="off">
+    </div>
+    <div class="chips-row">
+      <span class="controls-label" id="category-label">Category</span>
+      <div class="chips" id="category-chips" role="group" aria-labelledby="category-label"></div>
+    </div>
+    <div class="selects-row">
+      <label class="select-field">Store
+        <select id="store-select" class="select"></select>
+      </label>
+      <label class="select-field">Discount
+        <select id="discount-select" class="select">
+          <option value="0">All discounts</option>
+          <option value="25">25% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="select-field">Sort by
+        <select id="sort-select" class="select">
+          <option value="pct">Biggest % off</option>
+          <option value="saving">Biggest $ saving</option>
+          <option value="price">Price: low to high</option>
+        </select>
+      </label>
+      <p class="results-count" id="results-count" aria-live="polite">Showing 22 of 22 deals</p>
+    </div>
+  </section>
+
+  <section class="grid" id="deal-grid" aria-label="Deals"></section>
+
+  <section class="signal" id="signal" aria-labelledby="signal-title">
+    <h2 class="signal-title" id="signal-title">How the DealHawk signal works</h2>
+    <p class="signal-intro">A big percentage off means nothing if the &quot;usual&quot; price was invented for the sale. Every deal here was checked against the price the product actually sells for and against what other stores and deal roundups reported this week — then given one of three signals:</p>
+    <div class="signal-tiers">
+      <div class="signal-tier">
+        <span class="verdict-pill verdict-true">True deal</span>
+        <p>The real thing. A deep cut from a genuine usual price, at or near the lowest price reported anywhere this Black Friday. If you want it, this is the price to buy it at.</p>
+      </div>
+      <div class="signal-tier">
+        <span class="verdict-pill verdict-good">Good price</span>
+        <p>An honest saving, worth taking if you were buying anyway. It is not the deepest cut around, though, so a thirty-second comparison before checkout can still pay off.</p>
+      </div>
+      <div class="signal-tier">
+        <span class="verdict-pill verdict-modest">Modest cut</span>
+        <p>A real discount, but a small one. Fine if you need it today; if you can wait, prices like this often go deeper on Cyber Monday.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p><strong>DealHawk</strong> tracks 22 deals at 6 stores: Amazon, Best Buy, Costco, Newegg, Target and Walmart.</p>
+  <p>Prices checked Fri, Nov 27, 2026, from retailer Black Friday releases and deal roundups. Prices and stock can change at any time — the price shown at the store is the one that counts.</p>
+</footer>
+
+<script src="deals.js"></script>
+<script src="icons.js"></script>
+<script src="render.js"></script>
+<script src="filters.js"></script>
+</body>
+</html>
